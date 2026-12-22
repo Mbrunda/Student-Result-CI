@@ -13,16 +13,16 @@ pipeline {
         }
 
         stage('Install Dependencies') {
-            steps {
-                bat 'py -m pip install pytest'
-            }
-        }
+    steps {
+        bat '"C:/Users/Brunda.M/AppData/Local/Programs/Python/Python314/python.exe" -m pip install pytest'
+    }
+}
 
         stage('Unit Testing') {
-            steps {
-                bat 'py -m pytest -v'
-            }
-        }
+    steps {
+        bat '"C:/Users/Brunda.M/AppData/Local/Programs/Python/Python314/python.exe" -m pytest -v'
+    }
+}
     }
 
     post {
